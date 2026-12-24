@@ -1,0 +1,17 @@
+IP102-Seg annotations
+
+Copyright (c) 2026 The IP102-Seg authors
+
+The annotations in annotations/, the masks in masks/, the auxiliary training set in auxiliary/ and the documentation of
+this repository are licensed under the Creative Commons Attribution-NonCommercial 4.0 International License
+(CC BY-NC 4.0).
+
+  Summary:     https://creativecommons.org/licenses/by-nc/4.0/
+  Legal code:  https://creativecommons.org/licenses/by-nc/4.0/legalcode
+
+The code in evaluation/ is licensed separately under the MIT License (see LICENSE). evaluation/THIRD_PARTY_NOTICES.md
+names the work that code builds on.
+
+The IP102 images are not part of this repository. They, and the IP102 boxes and class labels that these annotations
+use, remain under the terms of IP102 (https://github.com/xpwu95/IP102), whose authors provide them free for academic
+use.
